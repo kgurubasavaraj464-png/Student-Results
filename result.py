@@ -11,11 +11,17 @@ def calculate_result(name, marks):
     else:
         result = "FAIL"
 
+    if percentage > 60:
+        eligibility = "ELIGIBLE"
+    else:
+        eligibility = "NOT ELIGIBLE"
+
     return {
         "name": name,
         "total": total,
         "percentage": percentage,
-        "result": result
+        "result": result,
+        "eligibility": eligibility
     }
 
 
@@ -35,3 +41,4 @@ if __name__ == "__main__":
     print("Total Marks:", student["total"])
     print("Percentage:", student["percentage"], "%")
     print("Result:", student["result"])
+    print("Eligibility:", student["eligibility"])
